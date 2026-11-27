@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/2399bda9-b54c-475a-88b7-2e148b3ac0fe
 
 ### The build
 
-<img width="2703" height="3568" alt="WhatsApp Image 2026-05-21 at 4 22 18 AM" src="https://github.com/user-attachments/assets/f1877731-aaa5-4f54-aea0-ba3955f54e54" />
+<img width="1519" height="1093" alt="WhatsApp Image 2026-05-21 at 4 22 18 AM (1)" src="https://github.com/user-attachments/assets/b3c67b03-3903-47e5-978c-1cfb816cc617" />
 
 
 ## ✨ Features
